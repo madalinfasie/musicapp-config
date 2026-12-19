@@ -1,9 +1,9 @@
 {
   "minimumAppVersion": 1,
   "client": {
-    "clientName": "VISIONOS",
-    "clientId": 101,
-    "clientVersion": "1.02",
+    "clientName": "ANDROID_VR",
+    "clientId": 28,
+    "clientVersion": "0.0.1",
     "deviceMake": "Apple",
     "deviceModel": "RealityDevice17,1",
     "osName": "visionOS",
